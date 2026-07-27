@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f7;
+}
+
+.navbar {
+    background: linear-gradient(135deg, #d63384, #6f42c1);
+    padding: 20px 40px;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-container i {
+    margin-right: 10px;
+}
+
+.hero {
+    background: linear-gradient(135deg, #d63384, #6f42c1);
+    color: white;
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.hero-subtitle {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.upload-section {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.upload-container {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.gender-selector {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.gender-selector label {
+    padding: 10px 20px;
+    border: 2px solid #d63384;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.upload-area {
+    border: 3px dashed #d63384;
+    border-radius: 15px;
+    padding: 50px 20px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.upload-area:hover {
+    background: #fdf2f7;
+}
+
+.upload-area i {
+    font-size: 3rem;
+    color: #d63384;
+    margin-bottom: 15px;
+}
+
+.preview-section {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.preview-section img {
+    max-width: 300px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.loading-spinner {
+    color: #d63384;
+    font-weight: bold;
+}
+
+.results-section {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 0 20px 50px;
+}
+
+.results-container {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+.skin-tone-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background: #f9f9f9;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.tone-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 3px solid #ddd;
+}
+
+#recommendationsText {
+    white-space: pre-line;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+#shoppingLinks a {
+    display: inline-block;
+    margin: 5px;
+    padding: 10px 20px;
+    background: #d63384;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 15px 25px;
+    border-radius: 10px;
+    display: none;
+    color: white;
+}
+
+.error-toast {
+    background: #dc3545;
+}
+
+.download-btn {
+    display: block;
+    margin: 25px auto 0;
+    padding: 12px 30px;
+    background: #6f42c1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.download-btn:hover {
+    background: #5a32a3;
+}

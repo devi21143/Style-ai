@@ -1,0 +1,9 @@
+Flask
+  Flask-CORS
+  Pillow
+  pillow-heif
+  opencv-contrib-python
+  groq
+  python-dotenv
+  Werkzeug
+  reportlab

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styling AI - Your Personal Fashion Stylist</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-magic"></i>
+                <span>Styling AI</span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Your Personal AI Fashion Stylist</h1>
+            <p class="hero-subtitle">Upload your photo and get personalized styling recommendations based on your skin tone</p>
+        </div>
+    </section>
+
+    <section class="upload-section">
+        <div class="upload-container">
+            <h2>Let's Style You</h2>
+
+            <div class="gender-selector">
+                <label><input type="radio" name="gender" value="Male" checked> Male</label>
+                <label><input type="radio" name="gender" value="Female"> Female</label>
+            </div>
+
+            <div class="upload-area" id="uploadArea">
+                <i class="fas fa-cloud-upload-alt"></i>
+                <h3>Click to Upload Your Photo</h3>
+                <input type="file" id="fileInput" accept="image/*" style="display:none;">
+            </div>
+
+            <div class="preview-section" id="previewSection" style="display:none;">
+                <img id="previewImage" src="" alt="Preview">
+                <div class="loading-spinner" id="loadingSpinner" style="display:none;">
+                    <p>Analyzing your style...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="results-section" id="resultsSection" style="display:none;">
+        <div class="results-container">
+            <h2>Your Personalized Style Profile</h2>
+            <div class="skin-tone-card">
+                <div class="tone-circle" id="toneCircle"></div>
+                <div id="toneInfo"></div>
+            </div>
+            <div id="recommendationsText"></div>
+            <div id="shoppingLinks"></div>
+            <button id="downloadPdfBtn" class="download-btn" style="display:none;">Download Style Report (PDF)</button>
+        </div>
+    </section>
+
+    <div id="errorToast" class="toast error-toast"></div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
